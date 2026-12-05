@@ -4,7 +4,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Text } from '@/components/ui/text';
 import * as React from 'react';
-import { Pressable, type TextInput, View, Alert } from 'react-native';
+import { Pressable, type TextInputInstance, View, Alert } from 'react-native';
 import { loginUser } from '@/lib/auth';
 import { useContext } from 'react';
 import { AuthContext } from '@/lib/context';
@@ -24,7 +24,7 @@ interface SignInFormProps {
 
 export function SignInForm({ onPressRegister, onAuthenticate }: SignInFormProps) {
   const insets = useSafeAreaInsets();
-  const passwordInputRef = React.useRef<TextInput>(null);
+  const passwordInputRef = React.useRef<TextInputInstance>(null);
   const [username, setUsername] = React.useState('');
   const [password, setPassword] = React.useState('');
   const [isLoading, setIsLoading] = React.useState(false);
