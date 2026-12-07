@@ -131,7 +131,7 @@ Logs for your project will appear below. Press Ctrl+C to exit.
 
 ### Adjusting the server to connect to
 * The iNethi-toolkit-app interacts with an iNethi toolkit Backend server.
-* The default server URL it will connect to is: https://backend.inethicloud.net/api/v1
+* The default server URL it will connect to is: https://backend.inethi-test.online/api/v1
 * If you want to change it simply create a `.env` file under **iNethi-toolkit-app/inethi** with the URL that should be used
  ```env
    EXPO_PUBLIC_BACKEND_URL=https://backend-dev.inethicloud.net/api/v1
