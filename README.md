@@ -140,7 +140,16 @@ Logs for your project will appear below. Press Ctrl+C to exit.
 
 ```typescript
 // Get the backend URL from environment variable or use default
-const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || 'https://backend.inethicloud.net/api/v1';
+const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || 'https://backend.inethi-test.online/api/v1';
+
+```
+* There are also two other files (total of three) that needs adjustment to the new server.
+
+```bash
+grep -lir 'inethi-test.online' *
+app/yoco-details/[id].tsx
+app/top-up-details/[id].tsx
+lib/axiosInstance.ts
 
 ```
 
